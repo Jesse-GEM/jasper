@@ -3,7 +3,6 @@
 The original Jasper is a scheduled task in the Claude desktop app on one computer (Jesse's account), set to require that computer. Jasper 2.0 replaces it. Nothing is switched off until Jasper 2.0 has proven itself side by side.
 
 ## Phase 0 — Set up (about 1 hour)
-- [ ] Share GEM Ops with community@ (setup/01-airtable.md)
 - [ ] Build and test the error Zap in community@'s Zapier (setup/02-zapier-error-zap.md)
 - [ ] Connect Airtable and Slack, and add the jasper skill, in the community Claude account (setup/03-claude-community-account.md)
 - [ ] Push this repo to GitHub

@@ -5,7 +5,7 @@ Jasper 2.0 replaces the original scheduled-task Jasper. It splits the job in thr
 | Layer | What does it | Runs where | Owner account |
 | --- | --- | --- | --- |
 | Detection | Zapier Manager error Zap | Zapier (always on) | community@geekestate.com |
-| Memory | `GEM Ops` Airtable base (Jasper Issues, Jasper Runs) | Airtable | GEM North America workspace; community@ added as collaborator |
+| Memory | `GEM Ops` Airtable base (Jasper Issues, Jasper Runs) | Airtable | community@ (GEM's only Airtable login), GEM North America workspace |
 | Diagnosis | Jasper skill in Claude | Claude, community account (on demand, optional daily cloud run) | community@geekestate.com |
 
 Why this shape:
@@ -60,7 +60,6 @@ Full field list: [setup/01-airtable.md](setup/01-airtable.md).
 ## Status
 
 - [x] GEM Ops base and tables created
-- [ ] community@ added as a collaborator on GEM Ops
 - [ ] Error Zap built in community@'s Zapier
 - [ ] Jasper skill added to the community Claude account, with Airtable and Slack connected
 - [ ] Parallel run (see SUNSET.md)

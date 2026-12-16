@@ -1,11 +1,6 @@
 # 1. Airtable — GEM Ops base
 
-**Done:** the base and both tables exist. **One manual step left:** share it with the community account.
-
-## Share with community@
-1. Open the **GEM Ops** base (workspace GEM North America).
-2. Share → invite `community@geekestate.com` as **Editor**.
-3. Sign in to Airtable as community@ once and accept the invite. Zapier and Claude both connect to Airtable through this login.
+**Done:** the base and both tables exist, under community@ (GEM's only Airtable login). Zapier and Claude both connect to Airtable through that login, so no sharing is needed.
 
 ## Schema
 

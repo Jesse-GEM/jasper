@@ -4,7 +4,7 @@ This repo holds the instructions, setup guides and code for Jasper 2.0, GEM's au
 
 ## Accounts
 - Everything Jasper 2.0 runs as belongs to the community account (community@geekestate.com): Claude, Zapier, Slack posting.
-- The GEM Ops Airtable base lives in the GEM North America workspace; community@ is a collaborator.
+- The GEM Ops Airtable base lives in the GEM North America workspace, under community@ (GEM's only Airtable login).
 - Repo access: Jesse and Drew.
 
 ## Airtable IDs (always use IDs in code, never names)

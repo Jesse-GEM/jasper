@@ -2,7 +2,7 @@
 
 Build this in **community@'s Zapier**. It has to live in the same account as the Zaps it watches. Time: about 30 minutes.
 
-Before you start: community@ has accepted the GEM Ops invite (setup/01-airtable.md), and Zapier is connected to Airtable and Slack as community@.
+Before you start: Zapier is connected to Airtable and Slack as community@.
 
 Zapier's app and field names below are as of December 2026; if a label differs slightly in the editor, pick the closest match.
 
