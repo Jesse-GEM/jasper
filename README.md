@@ -73,7 +73,7 @@ Full field list: [setup/01-airtable.md](setup/01-airtable.md).
 | `zapier/classify-error.js` | Code by Zapier step that builds the Issue Key |
 | `setup/01-airtable.md` | Base schema and the one manual step (share with community@) |
 | `setup/02-zapier-error-zap.md` | Step-by-step build of the error Zap in community@'s Zapier |
-| `setup/03-claude-community-account.md` | Connectors, skill, optional daily run in the community account |
+| `setup/03-claude-community-account.md` | Connectors, skill, daily run, Opal's part, in the community account |
 | `SUNSET.md` | Plan to run both Jaspers side by side, then retire the original |
 | `CLAUDE.md` | House rules for anyone (or any Claude) working in this repo |
 
