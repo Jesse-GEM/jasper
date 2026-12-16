@@ -5,7 +5,9 @@ The original Jasper is a scheduled task in the Claude desktop app on one compute
 ## Phase 0 — Set up (about 1 hour)
 - [ ] Build and test the error Zap in community@'s Zapier (setup/02-zapier-error-zap.md)
 - [ ] Connect Airtable and Slack, and add the jasper skill, in the community Claude account (setup/03-claude-community-account.md)
-- [ ] Push this repo to GitHub
+- [x] Push this repo to GitHub
+- [ ] Create Jasper 2.0's daily scheduled task in the community account
+- [ ] Compare the original Jasper skill's text against the parity table in README.md; add anything missing to `jasper/SKILL.md`
 
 ## Phase 1 — Run both, 2 weeks (10 business days)
 - Leave the original Jasper running as is.
@@ -23,7 +25,6 @@ If an item fails, fix it and extend the run by a week.
 ## Phase 2 — Cut over
 - [ ] In the Claude desktop app on the computer that runs the original, **pause** the original Jasper scheduled task. Don't delete it yet.
 - [ ] Update Opal's instructions (setup/03-claude-community-account.md, "Opal's part").
-- [ ] Optional: add Jasper 2.0's daily cloud run in the community account.
 - [ ] Post in #operations: Jasper 2.0 is live; the original is paused.
 
 ## Phase 3 — Clean up (2 weeks after cutover)

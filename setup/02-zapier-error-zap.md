@@ -70,13 +70,8 @@ Turn the Zap on.
 ## Second trigger: Zaps that get turned off (recommended)
 Zapier switches off Zaps that error repeatedly. Duplicate the Zap above and change step 1 to **Zapier Manager → Zap Turned Off** (or the closest trigger the editor offers). In step 2, map `errorMessage` to a fixed text `Zap turned off` so it classifies correctly.
 
-## Airtable automation failures (phase 2, optional)
-Airtable emails the automation's owner when an automation fails. To log these too:
-1. In the owner's Gmail, add a filter for Airtable automation-failure emails that forwards them to community@.
-2. Build a third copy of the Zap with trigger **Gmail → New Email Matching Search** in community@'s inbox.
-3. In step 2 map `zapName` to the automation name from the email subject, `errorMessage` to the email body, and type `Airtable` for `platform`.
-
-Do this after the parallel run, once the Zapier side is proven.
+## Airtable automation failures
+No Zap needed. Jasper reads Airtable automation run history directly through the Airtable connector on every run (see the sweep step in `jasper/SKILL.md`).
 
 ## Test
 1. Make a throwaway Zap that will fail (for example, an Airtable "Create Record" into a field that doesn't exist). Run it once.
