@@ -3,21 +3,26 @@
 This repo holds the instructions, setup guides and code for Jasper 2.0, GEM's automation-doctor. Read README.md first.
 
 ## Accounts
-- Everything Jasper 2.0 runs as belongs to the community account (community@geekestate.com): Claude, Zapier, Slack posting.
-- The GEM Ops Airtable base lives in the GEM North America workspace, under community@ (GEM's only Airtable login).
+- Everything Jasper runs as belongs to the community account (community@geekestate.com): Claude, Zapier, Airtable, Slack posting.
 - Repo access: Jesse and Drew.
 
 ## Airtable IDs (always use IDs in code, never names)
-- Base GEM Ops: `appp3pbTLHBE8OWEB`
-- Jasper Issues: `tblYZY7U48pa5Zllf`
-- Jasper Runs: `tblF6ogFZF2bdw09w`
-- Field names are part of the contract with the Zap. Renaming a field breaks the Zap; change both together.
+- Base GEM CRM: `appFmnMtGPBs6uvWv`
+- Jasper Events: `tbl3syRF6M8GK7Q5J`
+- Jasper Issues: `tbllI3qpCAuQ6FRK1`
+- Jasper Runs: `tbls9Pd8AEePMB1Vn`
+- Automation "Jasper — log events": `wfldRIi8R3k2G7hY3`
+- #operations Slack channel: `C09QMKEUH0B`
+- Field names in Jasper Events and Jasper Issues are read by `airtable/log-events.js`. Renaming one breaks logging; change both together.
+- `airtable/log-events.js` is the source of truth for the script in `wfldRIi8R3k2G7hY3`. Edit here, then update the automation.
 
 ## Rules
 - Airtable scripting and API need `{ name: "value" }` for single-select fields, not plain strings.
-- The Issue Key format is `Platform | Automation | Error Type`. `zapier/classify-error.js` builds it; keep `jasper/SKILL.md` in step with any change.
-- No secrets in this repo. API keys live in Zapier, Claude connectors, or GitHub Actions secrets.
-- Jasper only auto-applies safe, reversible fixes. Expired or broken auth is always flagged, never auto-fixed.
-- Jasper never repeats a fix already listed as failed in Fixes Tried.
+- Issue Key format: `Source | Automation | Error Type`. Built only in `airtable/log-events.js`.
+- No secrets in this repo.
+- Jasper only auto-applies safe, reversible fixes (record data). Any automation config or script change goes to the automation's draft and waits for a human to click Update.
+- Before Jasper replaces any automation draft: read it with get_automation (includeDeployedVersion), stop if the draft already differs from the live version, and send every node back unchanged except the fix.
+- Expired or broken auth is always flagged, never fixed.
+- Jasper never repeats a fix listed as failed in Fixes Tried.
 - Slack reports go to #operations. #jasper and #opal tags are used only in #operations.
 - Keep docs short and plain. Dates as YYYY-MM-DD.
