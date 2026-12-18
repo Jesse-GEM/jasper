@@ -13,6 +13,8 @@ This repo holds the instructions, setup guides and code for Jasper 2.0, GEM's au
 - Jasper Runs: `tbls9Pd8AEePMB1Vn`
 - Automation "Jasper — log events": `wfldRIi8R3k2G7hY3`
 - #operations Slack channel: `C09QMKEUH0B`
+- Contacts to Review: `tblzefJOHvjLQDDLU`; automations collect `wflNSjBOJCsL2KsM7`, post `wfljlr9HLCOvmBtoW`, add `wflVfZNmQWjTwUpyF`
+- #making-it-rain Slack channel: `C09RM1VBA9W`
 - Field names in Jasper Events and Jasper Issues are read by `airtable/log-events.js`. Renaming one breaks logging; change both together.
 - `airtable/log-events.js` is the source of truth for the script in `wfldRIi8R3k2G7hY3`. Edit here, then update the automation.
 
