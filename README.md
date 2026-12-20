@@ -74,6 +74,7 @@ If the original skill does anything not on this list, add it here and to `jasper
 | `setup/claude.md` | Connectors, skill, how to wake Jasper, Opal's part |
 | `SUNSET.md` | Side-by-side run and retirement of the original Jasper |
 | `opal/SKILL.md` | Opal: morning relationship brief across Jesse's, Drew's and community@'s touchpoints; supervises Jasper, inboxes and contacts |
+| `ruby/SKILL.md` | Ruby: morning pipeline digest in #notifications toward 10 new members a week; drafts follow-ups |
 | `contacts/` | Contacts review: unknown email contacts to Members leads via #making-it-rain (replaces the Email Lead Tracker Zap) |
 | `CLAUDE.md` | IDs and house rules for anyone working in this repo |
 
