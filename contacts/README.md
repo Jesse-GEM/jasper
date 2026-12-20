@@ -57,7 +57,7 @@ The automation posts a plain message today, because Airtable's button message ca
 
 ## Opal's daily task
 
-A cloud scheduled task on the community@ seat, weekdays around 6:40am Mountain (before the busy 7–10am window):
+A cloud scheduled task on the community@ seat, weekdays around 6:30am Mountain (before Opal's brief and Ruby's digest, and the busy 7–10am window):
 
 > Use the contacts-review skill. Do the daily contacts run in GEM CRM: review New contacts, fill in what the emails make clear, ignore vendors and noise, set up to 15 to Ready, and post the one-line summary to #making-it-rain. If this is the first run, do the backlog step first.
 
